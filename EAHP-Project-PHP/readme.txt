@@ -17,3 +17,6 @@ To run Emergency Ambulance Hiring Portal Project using PHP and MySQL Project,
 Admin Credential
 Username: admin
 Password: Test@123
+
+8. Remember to Thank me Later.
+
