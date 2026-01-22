@@ -1,0 +1,22 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PHP dependencies
+/vendor/
+
+# Environment & config (DO NOT COMMIT SECRETS)
+.env
+config.php
+database.php
+db.php
+
+# Uploads & runtime data
+/uploads/
+/cache/
+/logs/
+
+# Logs
+*.log
