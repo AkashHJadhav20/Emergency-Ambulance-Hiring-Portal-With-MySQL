@@ -1,4 +1,4 @@
-How to run the Emergency Ambulance Hiring Portal Project using PHP and MySQL
+To run Emergency Ambulance Hiring Portal Project using PHP and MySQL Project,
 
 1. Download the project zip file
 
